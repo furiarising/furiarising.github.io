@@ -3,137 +3,234 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Use - Furia Rising</title>
-    <style>
-        body {
-            font-family: 'Helvetica', 'Arial', sans-serif;
-            line-height: 1.7;
-            color: #2d3436;
-            max-width: 850px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background-color: #f5f6fa;
-        }
-        h1 {
-            font-size: 2.8em;
-            color: #1e272e;
-            text-align: center;
-            margin-bottom: 15px;
-        }
-        h2 {
-            font-size: 1.6em;
-            color: #2f3542;
-            margin-top: 35px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid #dfe4ea;
-        }
-        h3 {
-            font-size: 1.2em;
-            color: #57606f;
-            margin-top: 20px;
-            margin-left: 20px;
-        }
-        p {
-            font-size: 1em;
-            margin: 12px 0;
-        }
-        .intro {
-            font-style: italic;
-            color: #636e72;
-            text-align: center;
-            margin-bottom: 40px;
-            padding: 0 20px;
-        }
-        .last-updated {
-            font-size: 0.95em;
-            color: #747d8c;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .section {
-            margin-bottom: 35px;
-        }
-        .subsection {
-            margin-left: 25px;
-        }
-        ul {
-            list-style-type: disc;
-            margin-left: 40px;
-            margin-top: 10px;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        a {
-            color: #1e90ff;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .contact {
-            background-color: #dfe4ea;
-            padding: 25px;
-            border-radius: 10px;
-            text-align: center;
-            margin-top: 50px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-        .legal-links {
-            text-align: center;
-            margin-top: 30px;
-            font-size: 0.95em;
-        }
-        .welcome {
-            font-size: 1.1em;
-            color: #2d3436;
-            text-align: center;
-            margin-bottom: 30px;
-        }
-    </style>
+    <title>Furia Rising</title>
+    <meta name="description" content="Furia Rising is a free-to-play incremental RTS with tower defense. Build a base, raise a crew of cats called Risers, mine, smelt, craft, and hold off the golems.">
+    <meta property="og:title" content="Furia Rising">
+    <meta property="og:description" content="A free-to-play incremental RTS with tower defense, run by a crew of cats.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://furiarising.github.io/">
+    <meta property="og:image" content="https://furiarising.github.io/assets/img/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#f6eedd">
+    <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+    <link rel="preload" href="assets/fonts/fredoka-500.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <h1>Furia Rising</h1>
-    <p class="last-updated">Last Updated: June 07, 2025</p>
-    <p class="welcome">Welcome to Furia Rising!</p>
+    <a class="skip" href="#game">Skip to content</a>
 
+    <header class="hero">
+        <div class="bar">
+            <a class="home" href="./"><img src="assets/img/icon-96.webp" width="96" height="96" alt="">Furia Rising</a>
+            <nav aria-label="Main">
+                <a href="#game">The game</a>
+                <a href="#risers">Risers</a>
+                <a href="#team">The team</a>
+                <a class="keep" href="#join">Discord and support</a>
+            </nav>
+        </div>
+        <h1 class="wordmark" aria-label="Furia Rising">
+            <svg viewBox="67 -724 2995 734" aria-hidden="true"><path d="M67,-714L589,-714 589,-609 240,-609 240,-415 542,-415 542,-309 240,-309 240,0 67,0 67,-714zM665,-714L838,-714 838,-250C838,-207 854,-170 887,-141 920,-112 959,-98 1006,-98 1053,-98 1092,-112 1125,-141 1158,-170 1174,-207 1174,-250L1174,-714 1280,-714 1280,-250C1280,-179 1250,-117 1189,-66 1129,-15 1057,10 972,10 887,10 815,-15 755,-66 695,-117 665,-179 665,-250L665,-714zM1576,-609L1576,-387 1693,-387C1753,-387 1783,-422 1783,-492 1783,-565 1748,-609 1692,-609L1576,-609z M1403,-714L1730,-714C1795,-714 1848,-693 1891,-652 1934,-611 1956,-558 1956,-495 1956,-416 1919,-348 1852,-311L2016,0 1816,0 1675,-282 1659,-282 1576,-282 1576,0 1403,0 1403,-714zM2098,-714L2271,-714 2271,0 2098,0 2098,-714zM2672,-589L2563,-292 2767,-292 2672,-589z M2606,-714L2798,-714 3062,0 2861,0 2801,-187 2524,-187 2455,0 2342,0 2606,-714z"/></svg>
+            <svg viewBox="66 -724 3322 734" aria-hidden="true"><path d="M240,-609L240,-387 357,-387C417,-387 447,-422 447,-492 447,-565 412,-609 356,-609L240,-609z M67,-714L394,-714C459,-714 512,-693 555,-652 598,-611 620,-558 620,-495 620,-416 583,-348 516,-311L680,0 480,0 339,-282 323,-282 240,-282 240,0 67,0 67,-714zM762,-714L935,-714 935,0 762,0 762,-714zM1290,-724C1418,-724,1509,-680,1563,-592L1503,-538C1460,-590 1402,-616 1329,-616 1250,-616 1210,-591 1210,-542 1210,-522 1215,-507 1227,-495 1240,-483 1247,-477 1270,-469 1293,-461 1300,-459 1328,-452 1343,-449 1353,-446 1360,-444 1529,-400 1598,-325 1598,-217 1598,-48 1443,10 1296,10 1159,10 1066,-45 1019,-154L1078,-207C1129,-128 1188,-98 1280,-98 1376,-98 1424,-130 1424,-193 1424,-242 1381,-275 1334,-287 1311,-294 1282,-302 1246,-311 1210,-321 1181,-331 1160,-341 1077,-378 1036,-437 1036,-519 1036,-651 1127,-724 1290,-724zM1684,-714L1857,-714 1857,0 1684,0 1684,-714zM1991,-714L2150,-714 2509,-225 2509,-714 2614,-714 2614,0 2464,0 2096,-500 2096,0 1991,0 1991,-714zM3077,-724C3146,-724 3209,-712 3278,-660 3313,-634 3342,-600 3363,-559L3298,-518C3238,-590 3191,-616 3116,-616 3042,-616 2985,-593 2944,-546 2904,-499 2884,-439 2884,-364 2884,-288 2905,-225 2948,-174 2991,-123 3050,-98 3126,-98 3165,-98 3199,-105 3228,-120L3228,-257 3135,-257 3135,-362 3388,-362 3388,-101C3369,-68 3331,-41 3274,-20 3218,0 3157,10 3092,10 2823,10 2707,-184 2707,-357 2707,-460 2743,-546 2816,-617 2889,-688 2976,-724 3077,-724z"/></svg>
+        </h1>
+        <div class="stage">
+            <img src="assets/img/scene.webp" srcset="assets/img/scene-m.webp 1500w, assets/img/scene.webp 2600w" sizes="max(100vw, 1080px)" width="2600" height="1100" fetchpriority="high" alt="A calico cat stands outside a stone and tusk hut in the desert, facing a blue stone golem and a huge pink crystal.">
+        </div>
+        <div class="pitch">
+            <div class="wrap">
+                <p>Build a base, raise a crew of cats, and hold the line when the golems come. An incremental RTS with tower defense, free to play.</p>
+                <div class="actions">
+                    <a class="btn btn-red" href="https://store.steampowered.com/app/3940110/">View on Steam</a>
+                    <a class="btn btn-dark" href="https://discord.gg/3RASjFYzfd">Join the Discord</a>
+                </div>
+            </div>
+        </div>
+    </header>
 
-    <p class="intro">
-        Furia Rising is a unique game that has been created by lifelong gamer friends, and a great artist. 
-        We want everyone to have a great, fun offline game that is free-to-play. We were able to amass a great playtesting group of about 100 people, and are constantly fixing and updating the game.
-        We have some far fetched ideas and plans that will change the gaming world, if we are able to dedicate more time and build a bigger team. 
-        
-        
-        We promise to reinvest the money back into the game as much as possible and we will never forget or stop listening to our players/fans. 
-        This is a unique case of a highly ethical and talented development team with an extremely deep insight into all games, 
-        from PC, to older mmorpgs, and other strategy games, and we have a creative vision that we ultimately want people to see. 
+    <main>
+        <section class="loop" id="game">
+            <svg class="dune" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V34C180 4 330 2 520 26s330 34 520 10 290-30 400-14v38z"/></svg>
+            <div class="top">
+                <div class="wrap">
+                    <h2>It starts with one cat and one rock</h2>
+                    <p class="lede">Your cats are called Risers. They dig the ore, you decide what it becomes, and before long the whole crew is hitting very hard and mining very fast.</p>
 
-        This is not a corporate game with too many 'cooks in the kitchen', but a game that has a ton of content, strategy opportunities, and 
-        a great community.
+                    <div class="steps">
+                        <figure class="step first">
+                            <img class="shot" src="assets/img/mine.webp" width="1280" height="720" loading="lazy" alt="The base at night: a hut, a campfire and furnaces, with a Riser mining a rock under a lamp beside a lake.">
+                            <figcaption>
+                                <h3><img src="assets/img/ore.webp" width="160" height="160" alt="">Mine</h3>
+                                <p>Send your Risers to a mine and they get to work, hauling ore home and earning experience. Watch for drops along the way. Relics give you an active ability and a buff.</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="step">
+                            <img class="shot" src="assets/img/build.webp" width="1280" height="718" loading="lazy" alt="The build menu, showing a Runite Furnace, Azure Mine, Crafting Table and Tower.">
+                            <figcaption>
+                                <h3><img src="assets/img/hammer.webp" width="160" height="160" alt="">Build</h3>
+                                <p>Lay out your own base with mines, furnaces, crafting tables and towers.</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="step">
+                            <img class="shot" src="assets/img/smelt.webp" width="1280" height="714" loading="lazy" alt="The Steel Furnace panel, turning ore into ingots.">
+                            <figcaption>
+                                <h3><img src="assets/img/ingot.webp" width="160" height="160" alt="">Smelt</h3>
+                                <p>Turn raw ore into ingots, and upgrade your furnaces as you go.</p>
+                            </figcaption>
+                        </figure>
+                        <figure class="step">
+                            <img class="shot" src="assets/img/craft.webp" width="1280" height="716" loading="lazy" alt="The crafting screen, with a Ribbon Hat, Ribbon Axe and Ribbon Boots.">
+                            <figcaption>
+                                <h3><img src="assets/img/pickaxe.webp" width="160" height="160" alt="">Craft</h3>
+                                <p>Forge gear for your Risers. Every piece rolls one of six rarities, so the same recipe can come out average or amazing.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
 
-        As of today, we have 7 different skills, you can receieve up to 18 'Risers' that mine for ore. Each time you level, you can spend 4 skill points.
-        With the ores, you can make ingots, and then craft equipment to attach to the Risers. Eventually, the Risers start doing a lot of damage and will mine very fast. 
-        While mining, you will find drops, such as 'Relics'. These give you an active ability and a buff that increases progress on the Kingdom. Also, crafting of equipment,
-        you may sometimes get a high stat equipment, and sometimes an average equipment. While you are sleeping, your kingdom is still making progress and will give you money and experience when you relog in!
-        
-        
-        We also have a great referral system, so if you want to support us, please refer your friends we would greatly appreciate that.
+            <figure class="defend">
+                <img src="assets/img/defend.webp" width="1920" height="1080" loading="lazy" alt="Risers on wooden towers throw spells at stone golems walking along a canyon path.">
+                <figcaption>
+                    <h3><img src="assets/img/golem.webp" width="160" height="160" alt="">Defend</h3>
+                    <p>When you're ready for a challenge, put your Risers on the towers and start a tower defense round. Win gold and unlock new mines.</p>
+                </figcaption>
+            </figure>
 
-    </p>
-    <p class="intro">
-        For support, please join our discord server, and create a support ticket! The discord invite is <link>https://discord.gg/3RASjFYzfd</link>
-    </p>
+            <div class="facts">
+                <div class="wrap">
+                <div>
+                    <h3>It runs while you sleep</h3>
+                    <p>Your kingdom keeps making progress when you're away. Log back in to money and experience.</p>
+                </div>
+                <div>
+                    <h3>Your build is yours</h3>
+                    <p>Every level gives you skill points to spend, so you choose how your kingdom grows.</p>
+                </div>
+                <div>
+                    <h3>Better with friends</h3>
+                    <p>There's a referral system in the game. Bringing a friend is the best way to support us.</p>
+                </div>
+                </div>
+            </div>
+        </section>
 
+        <section class="risers" id="risers">
+            <div class="wrap">
+                <div class="split">
+                    <div>
+                        <h2>Meet the Risers</h2>
+                        <p class="lede">There are 19 to find, each with a role and a personality of their own.</p>
+                        <p>You unlock Risers by rolling for them, so yes, there's some gacha. You can check the odds in the game, and Furia Rising is fully free to play.</p>
+                    </div>
+                    <article class="card">
+                        <img src="assets/img/studious.png" width="349" height="352" loading="lazy" alt="Studious, a grey cat with long hair and round glasses.">
+                        <div>
+                            <h3>Studious</h3>
+                            <p>Born into a family of Scholars, prioritizing knowledge and wisdom over everything. Her eyesight suffered as a result of spending countless nights reading in dark rooms, but it soon became a non-issue as her studies exposed her to the Aether.</p>
+                            <dl>
+                                <div><dt>Nature</dt><dd>Cunning</dd></div>
+                                <div><dt>Favorite food</dt><dd>Tuna</dd></div>
+                                <div><dt>Birthday</dt><dd>October 14</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                </div>
+                <ul class="roster">
+                <li><span class="sprite"><img src="assets/img/risers/owl.webp" width="2688" height="230" alt="" loading="lazy"></span>Owl</li>
+                <li><span class="sprite"><img src="assets/img/risers/tabby.webp" width="2688" height="230" alt="" loading="lazy"></span>Tabby</li>
+                <li><span class="sprite"><img src="assets/img/risers/trinity.webp" width="2688" height="230" alt="" loading="lazy"></span>Trinity</li>
+                <li><span class="sprite"><img src="assets/img/risers/night.webp" width="2688" height="230" alt="" loading="lazy"></span>Night</li>
+                <li><span class="sprite"><img src="assets/img/risers/calico.webp" width="2688" height="230" alt="" loading="lazy"></span>Calico</li>
+                <li><span class="sprite"><img src="assets/img/risers/dusty.webp" width="2688" height="230" alt="" loading="lazy"></span>Dusty</li>
+                <li><span class="sprite"><img src="assets/img/risers/auburn.webp" width="2688" height="230" alt="" loading="lazy"></span>Auburn</li>
+                <li><span class="sprite"><img src="assets/img/risers/poison.webp" width="2688" height="230" alt="" loading="lazy"></span>Poison</li>
+                <li><span class="sprite"><img src="assets/img/risers/violet.webp" width="2688" height="230" alt="" loading="lazy"></span>Violet</li>
+                <li><span class="sprite"><img src="assets/img/risers/studious.webp" width="2688" height="230" alt="" loading="lazy"></span>Studious</li>
+                <li><span class="sprite"><img src="assets/img/risers/coral.webp" width="2688" height="230" alt="" loading="lazy"></span>Coral</li>
+                <li><span class="sprite"><img src="assets/img/risers/lavender.webp" width="2688" height="230" alt="" loading="lazy"></span>Lavender</li>
+                <li><span class="sprite"><img src="assets/img/risers/nature.webp" width="2688" height="230" alt="" loading="lazy"></span>Nature</li>
+                <li><span class="sprite"><img src="assets/img/risers/petal.webp" width="2688" height="230" alt="" loading="lazy"></span>Petal</li>
+                <li><span class="sprite"><img src="assets/img/risers/vampire.webp" width="2688" height="230" alt="" loading="lazy"></span>Vampire</li>
+                <li><span class="sprite"><img src="assets/img/risers/ocean.webp" width="2688" height="230" alt="" loading="lazy"></span>Ocean</li>
+                <li><span class="sprite"><img src="assets/img/risers/infernal.webp" width="2688" height="230" alt="" loading="lazy"></span>Infernal</li>
+                <li><span class="sprite"><img src="assets/img/risers/bolt.webp" width="2688" height="230" alt="" loading="lazy"></span>Bolt</li>
+                <li><span class="sprite cannon"><img src="assets/img/risers/cannoneer.webp" width="3000" height="290" alt="" loading="lazy"></span>Cannoneer</li>
+                </ul>
+            </div>
+        </section>
 
-    <div class="section contact">
-        <h2>1. Contact Us</h2>
-        <p>If you have questions, please contact us at:</p>
-        <p>Email: <a href="mailto:furiarisingadventure@gmail.com">furiarisingadventure@gmail.com</a></p>
-        <p>Thank you for playing Furia Rising!</p>
-    </div>
+        <section class="team" id="team">
+            <div class="text">
+                <div class="wrap">
+                    <h2>Made by lifelong gamer friends and a great artist</h2>
+                    <div class="cols">
+                        <p>This is not a corporate game with too many cooks in the kitchen. We know games deeply, from PC to older MMORPGs to strategy, and we have a creative vision that we want people to see. A playtesting group of about 100 people has helped us get here, and we're constantly fixing and updating.</p>
+                        <p>We promise to reinvest the money back into the game as much as possible, and we will never forget or stop listening to our players. We have some far-fetched plans, too. With more time and a bigger team, we think they can change the gaming world.</p>
+                    </div>
+                </div>
+            </div>
+            <img class="view" src="assets/img/horizon.webp" width="1920" height="1080" loading="lazy" alt="A calico cat seen from behind, looking across a misty valley at a distant golem.">
+        </section>
 
-    <p class="legal-links">
-        <a href="terms/">Terms of Service</a> &middot; <a href="privacy-policy/">Privacy Policy</a>
-    </p>
+        <div class="parade" aria-hidden="true"><div>
+            <span class="sprite"><img src="assets/img/risers/violet.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/auburn.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/poison.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/petal.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/dusty.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/vampire.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/nature.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/trinity.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/coral.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite cannon"><img src="assets/img/risers/cannoneer.webp" width="3000" height="290" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/lavender.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/owl.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/studious.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/bolt.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/tabby.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/infernal.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/night.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/ocean.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/calico.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/violet.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/auburn.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/poison.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/petal.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/dusty.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/vampire.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/nature.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/trinity.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/coral.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite cannon"><img src="assets/img/risers/cannoneer.webp" width="3000" height="290" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/lavender.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/owl.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/studious.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/bolt.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/tabby.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/infernal.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/night.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/ocean.webp" width="2688" height="230" alt="" loading="lazy"></span>
+            <span class="sprite"><img src="assets/img/risers/calico.webp" width="2688" height="230" alt="" loading="lazy"></span>
+        </div></div>
+
+        <section class="join" id="join">
+            <div class="wrap">
+                <div>
+                    <h2>Come talk to us</h2>
+                    <p>Our Discord is the place for feedback and help. If something's wrong, join and create a support ticket.</p>
+                    <div class="actions"><a class="btn btn-light" href="https://discord.gg/3RASjFYzfd">Join the Discord</a></div>
+                </div>
+                <p>Prefer email? Write to <a href="mailto:furiarisingadventure@gmail.com">furiarisingadventure@gmail.com</a>. Thank you for playing Furia Rising!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <span>&copy; 2026 Aesper LLC</span>
+            <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy-policy/">Privacy Policy</a></nav>
+        </div>
+    </footer>
 </body>
 </html>
